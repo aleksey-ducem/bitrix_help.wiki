@@ -4,7 +4,6 @@
   // $section_id - ID секции в которой лежит элемент
   // $section_code - символьный код секции в которой лежит элемент
   // $arFilter - массив дополнительных свойств для фильтрации
-
   <? // пример использования
   $objFindTools = new CIBlockFindTools();
   $elementID = $objFindTools->GetElementID(false, "super_element", false, "super_section", array("IBLOCK_ID" => 1));
